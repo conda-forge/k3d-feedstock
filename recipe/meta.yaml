@@ -1,5 +1,5 @@
 {% set name = "k3d" %}
-{% set version = "3.4.1" %}
+{% set version = "3.4.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: abece1b2854a917176963491b2a57015f55649f3ed3dd7e870b20a6c22ead6f8
+  sha256: 980e6a6189bac17d290cad5e2aae411096e48bda8d5f5b219c24d145b043e882
 
 build:
   noarch: python
